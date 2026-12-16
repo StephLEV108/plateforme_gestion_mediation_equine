@@ -63,7 +63,7 @@ Une application web mobile (PWA) qui automatise le parcours réservation → pai
 | Étape | Livrable |
 | --- | --- |
 | Analyse de l'existant (as-is) | Étude de devis et factures réels (anonymisés), irritants identifiés |
-| Cadrage | Note de cadrage : périmètre, gains estimés, hypothèses, risques |
+| Cadrage | [Note de cadrage](docs/note-de-cadrage.md) : périmètre, gains estimés, hypothèses, risques |
 | Processus cible (to-be) | Schéma en couloirs : parent, plateforme, médiatrice |
 | Expression du besoin | 14 user stories priorisées selon la méthode MoSCoW |
 | Règles de gestion | Offres, facturation, rappels, annulations, tout paramétrable |
