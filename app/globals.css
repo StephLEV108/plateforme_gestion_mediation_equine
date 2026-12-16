@@ -1,0 +1,57 @@
+@import "tailwindcss";
+
+@theme inline {
+  --color-sable: #f5f0e6;
+  --color-carte: #fffdf9;
+  --color-trait: #ddd4c3;
+  --color-encre: #2b261e;
+  --color-doux: #675e50;
+  --color-foret: #2f5d43;
+  --color-foret-fonce: #234833;
+  --color-mousse: #e3ecdf;
+  --color-ambre: #f8e7c6;
+  --color-ambre-encre: #6e4a0c;
+  --color-brique: #f6dfd5;
+  --color-brique-encre: #8a3217;
+  --font-sans: var(--font-nunito);
+}
+
+@layer base {
+  body {
+    background: var(--color-sable);
+    color: var(--color-encre);
+    color-scheme: light;
+  }
+  button:not(:disabled),
+  summary {
+    cursor: pointer;
+  }
+  :focus-visible {
+    outline: 3px solid #b5652f;
+    outline-offset: 2px;
+  }
+}
+
+@layer components {
+  .carte {
+    @apply rounded-2xl border border-trait bg-carte p-4;
+  }
+  .btn {
+    @apply inline-flex min-h-12 w-full items-center justify-center rounded-xl px-4 py-3 text-center font-bold transition-colors disabled:opacity-50;
+  }
+  .btn-plein {
+    @apply bg-foret text-white hover:bg-foret-fonce;
+  }
+  .btn-contour {
+    @apply border border-foret text-foret hover:bg-mousse;
+  }
+  .champ {
+    @apply mt-1 block min-h-12 w-full rounded-xl border border-[#a2967f] bg-white px-3 py-2 text-base;
+  }
+  .titre {
+    @apply text-2xl font-extrabold text-balance;
+  }
+  .sous-titre {
+    @apply text-lg font-bold;
+  }
+}
