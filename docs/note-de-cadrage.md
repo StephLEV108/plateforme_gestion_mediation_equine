@@ -14,7 +14,7 @@ Le MVP automatise le parcours administratif d'une médiatrice équine, de la ré
 
 ## Analyse de l'existant (as-is)
 
-Aujourd'hui tout est manuel : rendez-vous fixés par message, factures faites à la main, paiement par virement, chèque ou espèces. L'analyse de deux devis et factures réels (anonymisés ici) fait ressortir cinq irritants.
+Aujourd'hui tout est manuel : rendez-vous fixés par message, factures faites à la main, paiement par virement, chèque ou espèces. L'analyse de deux devis et factures réels (anonymisés ici) fait ressortir cinq irritants. Les montants indiqués sont fictifs.
 
 | Irritant | Constat | Impact |
 | --- | --- | --- |
@@ -28,7 +28,7 @@ La fiche de suivi de séance existe sur papier ; c'est un outil d'évaluation de
 
 ## Gains estimés
 
-Le gain potentiel est estimé entre 455 et 520 € de chiffre d'affaires par mois, soit environ 5 500 à 6 200 € par an. C'est une projection à partir de chiffres approximatifs, pas une mesure.
+Le gain potentiel est estimé entre 455 et 520 € de chiffre d'affaires par mois, soit environ 5 500 à 6 200 € par an. C'est une simulation à partir d'hypothèses fictives (temps passé, nombre de séances, annulations, tarifs), pas une mesure.
 
 **Temps administratif actuel, par mois**
 

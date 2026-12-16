@@ -20,7 +20,7 @@ L'analyse de l'existant fait ressortir cinq irritants :
 
 ## Gains estimés
 
-**455 à 520 € de chiffre d'affaires en plus par mois**, soit environ 5 500 à 6 200 € par an. C'est une projection à partir de chiffres approximatifs, pas une mesure.
+**455 à 520 € de chiffre d'affaires en plus par mois**, soit environ 5 500 à 6 200 € par an. C'est une simulation à partir d'hypothèses fictives (temps passé, nombre de séances, annulations, tarifs), pas une mesure.
 
 Temps administratif actuel, par mois :
 
