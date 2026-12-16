@@ -122,3 +122,7 @@ lib/          ← données fictives, règles de gestion, facture PDF
 ## Confidentialité
 
 Le projet est inspiré d'une activité réelle, avec l'accord de la personne concernée. Les noms, montants et données présents dans ce dépôt sont fictifs.
+
+## Licence
+
+Projet sous licence [MIT](LICENSE).
